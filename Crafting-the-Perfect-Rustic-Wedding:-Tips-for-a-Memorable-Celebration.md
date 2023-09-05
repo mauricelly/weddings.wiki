@@ -20,7 +20,7 @@ The beauty of a rustic wedding lies in its flexibility with decor, allowing you 
 
 To align with the laidback rustic vibe, opt for a delicious and fuss-free menu. Move away from the traditional alternate drop menu and consider shared feasting-style dining, food trucks, or bountiful grazing tables. Casual dining not only suits your budget but also fosters a more social atmosphere as guests converse while sharing plates of delectable food.
 
-Tip #4: Embrace a Relaxed Dress Code
+### Tip #4: Embrace a Relaxed Dress Code
 
 Rustic weddings are all about relaxation, and your attire should reflect this theme. Inform your guests about the casual dress code, perhaps providing a lookbook filled with warm neutral tones and natural fabrics. For the bride and groom, consider romantic lace gowns, messy up-dos, boho floral elements, and linen or tweed suits. Accessorize with statement hats, cowboy boots, and rustic bouquets for a true country-style touch.
 
@@ -34,8 +34,8 @@ Planning a rustic wedding involves capturing the essence of the countryside, emb
 
 ## Useful Resources
 
-[Catering Services Cikarang](https://www.dewiweddings.com/2023/07/catering-pernikahan-cikarang.html)
-[Paket Wedding Organizer Jakarta](https://www.dewiweddings.com/2019/11/wedding-organizer.html)
-[Daftar Harga Paket Pernikahan di Gedung.](https://www.dewiweddings.com/2023/05/pernikahan-500-gedung.html)
-[Spesial Catering Pernikahan di Jakarta.](https://www.dewiweddings.com/2023/05/catering-pernikahan-jakarta.html)
-[Aneka Servis Catering Jakarta Dan Bekasi](https://www.dewiweddings.com/p/layanan-catering-jakarta-bekasi.html)
+* [Catering Services Cikarang](https://www.dewiweddings.com/2023/07/catering-pernikahan-cikarang.html)
+* [Paket Wedding Organizer Jakarta](https://www.dewiweddings.com/2019/11/wedding-organizer.html)
+* [Daftar Harga Paket Pernikahan di Gedung.](https://www.dewiweddings.com/2023/05/pernikahan-500-gedung.html)
+* [Spesial Catering Pernikahan di Jakarta.](https://www.dewiweddings.com/2023/05/catering-pernikahan-jakarta.html)
+* [Aneka Servis Catering Jakarta Dan Bekasi](https://www.dewiweddings.com/p/layanan-catering-jakarta-bekasi.html)
