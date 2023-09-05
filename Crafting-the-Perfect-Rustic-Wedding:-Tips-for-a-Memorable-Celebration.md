@@ -12,7 +12,7 @@ A rustic wedding theme draws inspiration from the countryside, gardens, and farm
 
 The venue sets the stage for your rustic wedding, so choose one brimming with effortless country charm and natural features like exposed beams, corrugated iron, or brickwork. Ideal locations include rural farms, cozy barns, or private properties that offer a laidback ambiance.
 
-Tip #2: Embrace Natural Decor Elements
+### Tip #2: Embrace Natural Decor Elements
 
 The beauty of a rustic wedding lies in its flexibility with decor, allowing you to adapt it to your budget. Get creative with DIY rustic decorations or collaborate with a talented wedding stylist to craft a rustic-luxe theme. Incorporate natural decor elements such as lush greenery, dried florals, barrels, twine, pampas grass, wood, and even hay bales to create a cozy, rustic setting.
 
