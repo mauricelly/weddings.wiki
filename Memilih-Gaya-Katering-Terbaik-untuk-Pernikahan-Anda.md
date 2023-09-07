@@ -1,5 +1,3 @@
-# Memilih Gaya Katering Terbaik untuk Pernikahan Anda
-
 
 ![Catering Jakarta](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGebQ2oPyd-Qs590OrtF6f7FKt_LtTJgkkA5SSRMvniBKv2H0gA0DD7I4K1kjZi29icrhAdID0qhzRORQAXWgABhGjLclQsLDu0GmQSyyprks1YwKmaRKh9v-iyoU7z37bilDgI9kVKhFaoDA0LKWO2kVh4FZuF5vM-eAxGOGVIy-pZBb7PftdMfVy9Sg/s1000/desss.jpg)
 
