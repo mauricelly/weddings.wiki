@@ -1,7 +1,7 @@
 
 ![Catering Jakarta](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGebQ2oPyd-Qs590OrtF6f7FKt_LtTJgkkA5SSRMvniBKv2H0gA0DD7I4K1kjZi29icrhAdID0qhzRORQAXWgABhGjLclQsLDu0GmQSyyprks1YwKmaRKh9v-iyoU7z37bilDgI9kVKhFaoDA0LKWO2kVh4FZuF5vM-eAxGOGVIy-pZBb7PftdMfVy9Sg/s1000/desss.jpg)
 
-## Memilih Gaya Katering Terbaik untuk Pernikahan Anda
+## #Memilih Gaya Katering Terbaik untuk Pernikahan Anda
 Sabtu dan Minggu mungkin menjadi pilihan banyak pasangan untuk melangsungkan pernikahan mereka, dan alasan utamanya mungkin berkaitan dengan fleksibilitas dalam memilih gaya katering terbaik. Anda dapat mengikuti rute klasik dengan semua kemewahan dan kelengkapan, atau Anda dapat memilih sesuatu yang sedikit lebih santai dan modern; pilihannya ada pada Anda.
 
 **Untuk memudahkan, kami telah merangkum daftar gaya katering favorit kami - yang mungkin juga Anda jatuh cinta padanya!**
@@ -30,7 +30,7 @@ Berikut adalah beberapa hal yang perlu dipertimbangkan sebelum membuat keputusan
 
 * **Tema dan Gaya Pernikahan:** Tema dan gaya pernikahan Anda juga dapat memengaruhi gaya katering yang Anda pilih. Misalnya, BBQ atau food truck dapat menjadi pilihan ideal untuk pernikahan santai di luar ruangan. Namun, jika Anda merencanakan pernikahan formal berdandan hitam, makan malam ala carte atau menu degustasi multi-course mungkin lebih cocok.
 
-## Memilih gaya katering terbaik untuk pernikahan Anda di Jakarta
+## #Memilih gaya katering terbaik untuk pernikahan Anda di Jakarta
 
 ### 1. Makan Malam Ala Carte.
 
@@ -78,12 +78,12 @@ Meskipun gaya katering ini bisa lebih terjangkau karena ukurannya yang lebih kec
 
 Kecuali jika tamu Anda mengharapkan hidangan besar dan berat, canapes sangat cocok untuk malam di bawah bintang-bintang atau acara makan ringan di pernikahan Anda. Namun, Anda masih bisa berkreasi dengan masakan internasional dan estetika visual.
 
-## Akhir Kata
+## #Akhir Kata
 Untuk memutuskan gaya katering apa yang akan dipilih, Anda harus mempertimbangkan faktor seperti jumlah tamu, ruang tempat acara, batasan diet, dan tema serta dekorasi keseluruhan pernikahan Anda.
 
 Dengan mengevaluasi faktor-faktor ini secara menyeluruh, Anda dapat memilih gaya yang sempurna yang sesuai dengan visi dan prioritas unik Anda. Di Dewi's Catering, kami ingin memastikan Anda memiliki semua wawasan berharga yang Anda butuhkan untuk memahami berbagai gaya katering yang tersedia untuk pernikahan di Jakarta; dan ingatlah, bekerja sama dengan katerer pilihan Anda adalah kunci untuk merencanakan dan menjalankan layanan katering dengan semulus mungkin.
 
-## Useful Resources:
+## #Useful Resources:
 
 1. [Catering Services dan Paket Pernikahan Lengkap di Hotel/ Gedung, Aula dan di rumah Cikarang Jababeka.](https://www.dewiweddings.com/2023/07/catering-pernikahan-cikarang.html)
 2. [Paket Wedding Organizer Jakarta](https://www.dewiweddings.com/2019/11/wedding-organizer.html)
