@@ -84,8 +84,8 @@ Dengan mengevaluasi faktor-faktor ini secara menyeluruh, Anda dapat memilih gaya
 
 ## Useful Resources:
 
-[Catering Services dan Paket Pernikahan Lengkap di Hotel/ Gedung, Aula dan di rumah Cikarang Jababeka.](https://www.dewiweddings.com/2023/07/catering-pernikahan-cikarang.html)
-[Paket Wedding Organizer Jakarta](https://www.dewiweddings.com/2019/11/wedding-organizer.html)
-[Daftar Harga Paket Pernikahan di Gedung.](https://www.dewiweddings.com/2023/05/pernikahan-500-gedung.html)
-[Spesial Catering Pernikahan di Jakarta.](https://www.dewiweddings.com/2023/05/catering-pernikahan-jakarta.html)
-[Aneka Servis Catering Jakarta Dan Bekasi](https://www.dewiweddings.com/p/layanan-catering-jakarta-bekasi.html)
+1. [Catering Services dan Paket Pernikahan Lengkap di Hotel/ Gedung, Aula dan di rumah Cikarang Jababeka.](https://www.dewiweddings.com/2023/07/catering-pernikahan-cikarang.html)
+2. [Paket Wedding Organizer Jakarta](https://www.dewiweddings.com/2019/11/wedding-organizer.html)
+3. [Daftar Harga Paket Pernikahan di Gedung.](https://www.dewiweddings.com/2023/05/pernikahan-500-gedung.html)
+4. [Spesial Catering Pernikahan di Jakarta.](https://www.dewiweddings.com/2023/05/catering-pernikahan-jakarta.html)
+5. [Aneka Servis Catering Jakarta Dan Bekasi](https://www.dewiweddings.com/p/layanan-catering-jakarta-bekasi.html)
